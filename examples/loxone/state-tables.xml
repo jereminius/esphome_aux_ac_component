@@ -1,0 +1,120 @@
+<StateTables>
+  <State name="feedback-mode">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="1" CondV0="79" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="72" Input1="2" CondV1="95" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="67" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="72" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="5" Input0="1" CondV0="70" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="6" Input0="1" CondV0="68" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="feedback-fan">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="1" CondV0="65" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="76" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="77" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="72" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="feedback-swing">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="1" CondV0="79" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="86" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="72" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="66" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="http-mode">
+    <StateText Valid="true" ValidV="true" Text="OFF" TextV="0" Input0="5" Cond0="1" Input1="3" Cond1="1" CondV1="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="5" Cond0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="4" Cond0="3" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" Cond0="4" />
+    <StateText Valid="true" ValidV="true" Text="OFF" TextV="0" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="HEAT_COOL" TextV="0" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="COOL" TextV="0" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="HEAT" TextV="0" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="FAN_ONLY" TextV="0" Input0="1" CondV0="5" />
+    <StateText Valid="true" ValidV="true" Text="DRY" TextV="0" Input0="1" CondV0="6" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="http-temperature">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="5" Cond0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="4" Cond0="3" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" CondV0="5" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" Cond0="4" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="&lt;v1.1&gt;" TextV="0" Input0="1" Cond0="2" CondV0="16" Input1="1" Cond1="4" CondV1="32" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="http-fan">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="5" Cond0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="4" Cond0="3" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" Cond0="4" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="AUTO" TextV="0" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="LOW" TextV="0" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="MEDIUM" TextV="0" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="HIGH" TextV="0" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="http-swing">
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="5" Cond0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="4" Cond0="3" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" Input0="3" Cond0="4" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="OFF" TextV="0" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="VERTICAL" TextV="0" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="HORIZONTAL" TextV="0" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="BOTH" TextV="0" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="native-mode">
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="5" Input0="1" CondV0="5" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="6" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" />
+  </State>
+  <State name="native-fan">
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="5" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="6" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" />
+  </State>
+  <State name="native-swing">
+    <StateText Valid="true" ValidV="true" Text="" TextV="7" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="8" />
+  </State>
+  <State name="native-temperature">
+    <StateText Valid="true" ValidV="true" Text="" TextV="25" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="&lt;v1.1&gt;" Input0="1" Cond0="2" CondV0="16" Input1="1" Cond1="4" CondV1="32" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="25" />
+  </State>
+  <State name="desired-mode">
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="6" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="5" Input0="1" CondV0="5" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="desired-fan">
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" Input0="1" CondV0="1" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="4" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="5" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="6" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="0" />
+  </State>
+  <State name="desired-swing">
+    <StateText Valid="true" ValidV="true" Text="" TextV="2" Input0="1" CondV0="7" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="3" Input0="1" CondV0="2" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="4" Input0="1" CondV0="3" />
+    <StateText Valid="true" ValidV="true" Text="" TextV="1" />
+  </State>
+</StateTables>
