@@ -58,3 +58,18 @@ The POST commands use URL parameters and a small form body. The temperature
 table formats 16–32 °C to one decimal place. Verify that offline feedback
 blocks commands, that a remote change produces no echo, and that restoring
 feedback while the unit is off leaves it off before enabling normal use.
+
+## ESPHome example
+
+The example uses ESPHome 2025.12.5 and the component in this checkout.
+Copy the examples/loxone directory and components directory into a private
+build directory, keeping the relative paths. Provide wifi_ssid, wifi_password,
+api_encryption_key and ota_password in a local secrets.yaml beside ac-example.yaml.
+Run `esphome compile ac-example.yaml` there. Check the ESP-12E board and UART
+pin assignments against your hardware. Serial logging is disabled on this bus.
+
+Reserve an address for the node in DHCP. With api.reboot_timeout set to 0s,
+the node can serve Loxone over HTTP without a persistent native API client.
+Wi-Fi recovery retains its separate 15-minute timeout. A new node needs a
+unique name and matching climate name and URLs. Keep secrets and compiled
+images private.
